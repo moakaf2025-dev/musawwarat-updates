@@ -1,0 +1,18 @@
+{
+ "catalog_version": "2026-12-12",
+ "source_note": "أسعار Gemini API الرسمية (ai.google.dev/pricing)، بالدولار لكل مليون رمز.",
+ "app": {"latest": "1.0", "url": "", "notes": ""},
+ "drive": {"free": true, "text": "Google Drive مجاني دائمًا، ويحوّل الكتب كاملة: لا مفتاح ولا بطاقة دفع."},
+ "gemini_free_tier": "المفتاح بلا دفع لا يكفي إلا لصفحات قليلة في اليوم؛ للكتب الكاملة يلزم تفعيل الدفع في AI Studio.",
+ "models": [
+  {"id": "gemini-3.1-flash-lite", "name": "Flash-Lite", "label": "اقتصادي — Flash-Lite", "role": "fallback",
+   "usd_in": 0.25, "usd_out": 1.50, "per_page": 0.0025,
+   "thinking": "minimal", "max_out": 16000, "timeout": 180, "changes": []},
+  {"id": "gemini-3.8-flash", "name": "3.8 Flash", "label": "الأدق — 3.8 Flash", "role": "primary",
+   "usd_in": 0.75, "usd_out": 3.75, "per_page": 0.0064,
+   "thinking": "low", "max_out": 32768, "timeout": 300,
+   "changes": [{"from": "2027-01-01", "usd_in": 1.50, "usd_out": 7.50, "per_page": 0.013,
+                "text": "ينتهي السعر التمهيدي لـ 3.8 Flash في 31 ديسمبر 2026، ويتضاعف السعر من 1 يناير 2027."}]}
+ ],
+ "messages": []
+}
